@@ -1,0 +1,288 @@
+
+<style>
+  .page { padding: 1.5rem 0; font-family: var(--font-sans); }
+  .condition-card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); margin-bottom: 1.5rem; overflow: hidden; }
+  .condition-header { padding: 1rem 1.25rem; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .condition-title { font-size: 13px; font-weight: 500; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.04em; margin: 0 0 4px; }
+  .condition-desc { font-size: 15px; font-weight: 500; color: var(--color-text-primary); margin: 0 0 8px; }
+  .condition-meta { font-size: 13px; color: var(--color-text-secondary); margin: 0; }
+  .badge { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; padding: 3px 10px; border-radius: var(--border-radius-md); font-weight: 500; margin-left: 8px; }
+  .badge-open { background: var(--color-background-warning); color: var(--color-text-warning); }
+  .badge-cleared { background: var(--color-background-success); color: var(--color-text-success); }
+  .latest-comment { background: var(--color-background-warning); border-left: 3px solid #EF9F27; margin: 0; padding: 0.75rem 1.25rem; font-size: 13px; color: var(--color-text-primary); }
+  .latest-label { font-weight: 500; font-size: 12px; color: var(--color-text-warning); margin-bottom: 4px; }
+  .activity-list { padding: 0.5rem 0; }
+  .activity-item { display: flex; gap: 12px; padding: 0.5rem 1.25rem; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .activity-item:last-child { border-bottom: none; }
+  .activity-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; margin-top: 5px; }
+  .dot-response { background: #E24B4A; }
+  .dot-submit { background: #1D9E75; }
+  .dot-attach { background: #378ADD; }
+  .dot-added { background: #888780; }
+  .dot-cleared { background: #1D9E75; }
+  .activity-content { flex: 1; min-width: 0; }
+  .activity-time { font-size: 12px; color: var(--color-text-tertiary); margin: 0 0 2px; }
+  .activity-text { font-size: 13px; color: var(--color-text-primary); margin: 0; }
+  .activity-msg { font-size: 13px; color: var(--color-text-secondary); margin: 4px 0 0; font-style: italic; }
+  .files-toggle { font-size: 12px; color: var(--color-text-secondary); margin: 4px 0 0; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+  .files-list { font-size: 11px; color: var(--color-text-tertiary); margin: 4px 0 0; line-height: 1.6; display: none; }
+  .files-list.open { display: block; }
+  .section-divider { font-size: 12px; font-weight: 500; color: var(--color-text-tertiary); text-transform: uppercase; letter-spacing: 0.06em; padding: 0.5rem 1.25rem; background: var(--color-background-secondary); border-bottom: 0.5px solid var(--color-border-tertiary); }
+  h2 { font-size: 18px; font-weight: 500; margin: 0 0 1.25rem; color: var(--color-text-primary); }
+</style>
+
+<div class="page">
+<h2>Loan conditions &amp; activity log</h2>
+
+<!-- CONDITION 1 -->
+<div class="condition-card">
+  <div class="condition-header">
+    <p class="condition-title">Required prior to closing – 5 &nbsp;·&nbsp; Deposit documentation <span class="badge badge-open">Open</span></p>
+    <p class="condition-desc">TD Bank 5355 &nbsp;|&nbsp; 05/11/26 deposit &nbsp;|&nbsp; $38,070.36</p>
+    <p class="condition-meta">Source of funds not shown on previously provided statements. Cancelled check(s) needed to match invoices.</p>
+  </div>
+  <div class="latest-comment">
+    <p class="latest-label"><i class="ti ti-message" aria-hidden="true"></i> Latest comment — Jun 19, 2026, 3:13 PM ET</p>
+    We need a copy of the cancelled check(s) to confirm which invoices to connect with.
+  </div>
+  <div class="section-divider">Activity</div>
+  <div class="activity-list">
+    <div class="activity-item">
+      <div class="activity-dot dot-submit"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 20, 2026 · 1:28 PM ET</p>
+        <p class="activity-text">Condition submitted for review</p>
+        <span class="files-toggle" onclick="this.nextElementSibling.classList.toggle('open'); this.textContent = this.nextElementSibling.classList.contains('open') ? 'Hide files ▲' : 'Show attached files ▼'">Show attached files ▼</span>
+        <p class="files-list">CPA letter James Riddle (1).pdf · RapidRemodel Invoice Florio Aug 14 25 Dog Bath Bed.pdf · RapidRemodel Invoice Pat Repair Deck Joists Prep AHU Ducting Etc 04-26.pdf · RapidRemodel Invoice Florio Replace Bidet Seat Master Bath June 2025.pdf · RapidRemodel Invoice Pat Attic Fan-Sink-New Wiring Sauna July 2025.pdf · RapidRemodel Invoice Pat Repair Paint walls Basement 05-26.pdf · RapidRemodel Invoice Florio Replace Kitchen Faucet.pdf · RapidRemodel Invoice Florio Concrete Repairs May 26.pdf · RapidRemodel Invoice Pat C - Attic HVAC Duct Removal -Patch Ceilings Prime 3-26.pdf · RapidRemodel Invoice Florio Install Jeff Bath Fan.pdf · RapidRemodel Invoice Florio Replace Pot Filler Handheld Tub Paint Ceiling June 2025.pdf · RapidRemodel Invoice Pat Replace Attic Fan Trim Closet Repair Fan Motor 04-26.pdf · RapidRemodel Invoice Pat C - Paint Bedroom ceilings-patch bath ceiling-rip out and build new closet basement 03-26.pdf · RapidRemodel Invoice Pat Repairs Windows etc 02-2026.pdf · RapidRemodel Invoice Pat Basement Electric-Plumbing 03-26.pdf · RapidRemodel Invoice Pat Rebuild AHU Coil Etc 04-26.pdf · RapidRemodel Invoice Florio Shelving Dog Door Misc Repairs.pdf · RapidRemodel Invoice Pat ERV System - Minisplit cleaning 03-26.pdf · RapidRemodel Invoice Florio Replace Fan Add Lights Kitchen MISC June 2025.pdf · RapidRemodel Invoice Florio Cabin Install Hot Tub Wire Storm Door.pdf · RapidRemodel Invoice Florio Aug 27 25 GFCI Man Cave New Lights pole etc.pdf · RapidRemodel Invoice Pat New DEHUM Repair Seating 04-26.pdf · RapidRemodel Invoice Florio Outside Toilet Mirror Hose Repairs April-May 26.pdf · RapidRemodel Invoice Pat REPLACE CARRIER CASE REBUILD UNIT 03-26.pdf · 07-28-25 Deposit.pdf · Rapid Remodel Business Narrative NO EMPLOYEES.docx · CPA letter James Riddle (2).pdf · Connie Schute Home Remodel 2025 - 100297.pdf</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-response"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 19, 2026 · 3:13 PM ET</p>
+        <p class="activity-text">Lender responded</p>
+        <p class="activity-msg">"We need a copy of the cancelled check(s) to confirm which invoices to connect with."</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-submit"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 19, 2026 · 9:40 AM ET</p>
+        <p class="activity-text">Condition submitted for review</p>
+        <span class="files-toggle" onclick="this.nextElementSibling.classList.toggle('open'); this.textContent = this.nextElementSibling.classList.contains('open') ? 'Hide files ▲' : 'Show attached files ▼'">Show attached files ▼</span>
+        <p class="files-list">4451 Loraine Ln 18017 09-2025 proposal.pdf · RapidRemodel Invoice Florio Replace Fan Add Lights Kitchen MISC June 2025.pdf · RapidRemodel Invoice Florio Replace Pot Filler Handheld Tub Paint Ceiling June 2025.pdf · RapidRemodel Invoice Florio Replace Bidet Seat Master Bath June 2025.pdf · RapidRemodel Invoice Florio Shelving Dog Door Misc Repairs.pdf · RapidRemodel Invoice Florio Cabin Install Hot Tub Wire Storm Door.pdf · RapidRemodel Invoice Florio Install Jeff Bath Fan.pdf · RapidRemodel Invoice Pat Attic Fan-Sink-New Wiring Sauna July 2025.pdf · RapidRemodel Invoice Florio Aug 27 25 GFCI Man Cave New Lights pole etc.pdf · RapidRemodel Invoice Florio Aug 14 25 Dog Bath Bed.pdf · RapidRemodel Invoice Florio Replace Kitchen Faucet.pdf · RapidRemodel Invoice Pat C - Paint Bedroom ceilings-patch bath ceiling-rip out and build new closet basement 03-26.pdf · RapidRemodel Invoice Pat C - Attic HVAC Duct Removal -Patch Ceilings Prime 3-26.pdf · RapidRemodel Invoice Pat Repairs Windows etc 02-2026.pdf · RapidRemodel Invoice Pat Basement Electric-Plumbing 03-26.pdf · RapidRemodel Invoice Pat REPLACE CARRIER CASE REBUILD UNIT 03-26.pdf · RapidRemodel Invoice Pat New DEHUM Repair Seating 04-26.pdf · RapidRemodel Invoice Florio Concrete Repairs May 26.pdf · RapidRemodel Invoice Pat Replace Attic Fan Trim Closet Repair Fan Motor 04-26.pdf · RapidRemodel Invoice Pat Repair Deck Joists Prep AHU Ducting Etc 04-26.pdf · RapidRemodel Invoice Pat Rebuild AHU Coil Etc 04-26.pdf · RapidRemodel Invoice Pat ERV System - Minisplit cleaning 03-26.pdf · RapidRemodel Invoice Pat Repair Paint walls Basement 05-26.pdf · RapidRemodel Invoice Florio Outside Toilet Mirror Hose Repairs April-May 26.pdf</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-response"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 17, 2026 · 7:54 PM ET</p>
+        <p class="activity-text">Lender responded</p>
+        <p class="activity-msg">"In addition to the cancelled check, we need the coinciding billing/contract/invoice. Thank you."</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-submit"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 17, 2026 · 2:41 PM ET</p>
+        <p class="activity-text">Condition submitted for review</p>
+        <span class="files-toggle" onclick="this.nextElementSibling.classList.toggle('open'); this.textContent = this.nextElementSibling.classList.contains('open') ? 'Hide files ▲' : 'Show attached files ▼'">Show attached files ▼</span>
+        <p class="files-list">03-24-2026 deposit.pdf · 05-11-2026 deposit.pdf · 01-09-2026 deposit.pdf · 02-23-2026 deposit.pdf · 01-26-2026 deposit.pdf · 11-13-2025 deposit.pdf · 10-09-2025 Deposit (1).pdf · 12-12-2025 deposit.pdf · 11-03-2025 deposit.pdf</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-response"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 16, 2026 · 6:06 PM ET</p>
+        <p class="activity-text">Lender responded</p>
+        <p class="activity-msg">"We need the billing details — invoice, etc."</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-added"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 16, 2026 · 6:06 PM ET</p>
+        <p class="activity-text">Condition added to loan</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONDITION 2 -->
+<div class="condition-card">
+  <div class="condition-header">
+    <p class="condition-title">Please provide &nbsp;·&nbsp; Business invoice <span class="badge badge-open">Open</span></p>
+    <p class="condition-desc">Florio — 02/23/26 deposit &nbsp;|&nbsp; $497 discrepancy</p>
+    <p class="condition-meta">Difference between deposited amount and invoiced amount. Invoice totaling $10,887.24 needed to match the 2/23/26 check.</p>
+  </div>
+  <div class="latest-comment">
+    <p class="latest-label"><i class="ti ti-message" aria-hidden="true"></i> Latest comment — Jun 22, 2026, 5:07 PM ET</p>
+    We need the invoice that totals $10,887.24 to match the amount of the check from 2/23/26.
+  </div>
+  <div class="section-divider">Activity</div>
+  <div class="activity-list">
+    <div class="activity-item">
+      <div class="activity-dot dot-response"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 22, 2026 · 5:07 PM ET</p>
+        <p class="activity-text">Lender responded</p>
+        <p class="activity-msg">"We need the invoice that totals $10,887.24 to match the amount of the check from 2/23/26."</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-submit"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 20, 2026 · 1:28 PM ET</p>
+        <p class="activity-text">Condition submitted for review (same document package as above)</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-added"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 19, 2026 · 3:48 PM ET</p>
+        <p class="activity-text">Condition added to loan</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONDITION 3 -->
+<div class="condition-card">
+  <div class="condition-header">
+    <p class="condition-title">Please provide &nbsp;·&nbsp; Business invoice <span class="badge badge-cleared">Cleared</span></p>
+    <p class="condition-desc">Gittleman — 07/28/25 deposit &nbsp;|&nbsp; $16,625.53</p>
+    <p class="condition-meta">Invoice for Florio client at this amount. Condition cleared after documentation submitted.</p>
+  </div>
+  <div class="section-divider">Activity</div>
+  <div class="activity-list">
+    <div class="activity-item">
+      <div class="activity-dot dot-cleared"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 22, 2026 · 5:42 PM ET</p>
+        <p class="activity-text">Condition cleared ✓</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-submit"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 20, 2026 · 1:28 PM ET</p>
+        <p class="activity-text">Condition submitted for review (same document package)</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-added"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 19, 2026 · 3:45 PM ET</p>
+        <p class="activity-text">Condition added to loan</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONDITION 4 -->
+<div class="condition-card">
+  <div class="condition-header">
+    <p class="condition-title">Deposit documentation &nbsp;·&nbsp; TD Bank 5355 <span class="badge badge-open">Open</span></p>
+    <p class="condition-desc">03/24/26 deposit &nbsp;|&nbsp; $26,973.69</p>
+    <p class="condition-meta">Source of funds not shown on previously provided statements. Cancelled checks and matching invoices still needed.</p>
+  </div>
+  <div class="latest-comment">
+    <p class="latest-label"><i class="ti ti-message" aria-hidden="true"></i> Latest comment — Jun 22, 2026, 5:58 PM ET</p>
+    We need a copy of the cancelled checks/deposit slips to match the invoices. Please also provide the cancelled check and coinciding billing/contract/invoice.
+  </div>
+  <div class="section-divider">Activity</div>
+  <div class="activity-list">
+    <div class="activity-item">
+      <div class="activity-dot dot-response"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 22, 2026 · 5:58 PM ET</p>
+        <p class="activity-text">Lender responded</p>
+        <p class="activity-msg">"We need a copy of the cancelled checks/deposit slips to match the invoices, plus the coinciding billing/contract/invoice."</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-submit"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 20, 2026 · 1:28 PM ET</p>
+        <p class="activity-text">Condition submitted for review (same document package)</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-response"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 19, 2026 · 3:06 PM ET</p>
+        <p class="activity-text">Lender responded</p>
+        <p class="activity-msg">"Please provide the cancelled check and coinciding billing/contract/invoice. Thank you."</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-submit"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 19, 2026 · 9:40 AM ET</p>
+        <p class="activity-text">Condition submitted for review (same document package as condition 1)</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-response"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 17, 2026 · 7:53 PM ET</p>
+        <p class="activity-text">Lender responded</p>
+        <p class="activity-msg">"Please provide the cancelled check and coinciding billing/contract/invoice. Thank you."</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-submit"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 17, 2026 · 2:41 PM ET</p>
+        <p class="activity-text">Condition submitted for review</p>
+        <span class="files-toggle" onclick="this.nextElementSibling.classList.toggle('open'); this.textContent = this.nextElementSibling.classList.contains('open') ? 'Hide files ▲' : 'Show attached files ▼'">Show attached files ▼</span>
+        <p class="files-list">03-24-2026 deposit.pdf · 05-11-2026 deposit.pdf · 01-09-2026 deposit.pdf · 02-23-2026 deposit.pdf · 01-26-2026 deposit.pdf · 11-13-2025 deposit.pdf · 10-09-2025 Deposit (1).pdf · 12-12-2025 deposit.pdf · 11-03-2025 deposit.pdf</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-response"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 16, 2026 · 7:07 PM ET</p>
+        <p class="activity-text">Lender responded</p>
+        <p class="activity-msg">"We need the coinciding billing document/invoice."</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-submit"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 16, 2026 · 10:32 AM ET</p>
+        <p class="activity-text">Condition submitted for review</p>
+        <span class="files-toggle" onclick="this.nextElementSibling.classList.toggle('open'); this.textContent = this.nextElementSibling.classList.contains('open') ? 'Hide files ▲' : 'Show attached files ▼'">Show attached files ▼</span>
+        <p class="files-list">Assets-Source-03-24-2026 deposit.pdf · Assets-Source-12-12-2025 deposit.pdf · Assets-Source-05-11-2026 deposit.pdf</p>
+      </div>
+    </div>
+    <div class="activity-item">
+      <div class="activity-dot dot-added"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 12, 2026 · 5:59 PM ET</p>
+        <p class="activity-text">Condition added to loan</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONDITION 5 (stub) -->
+<div class="condition-card">
+  <div class="condition-header">
+    <p class="condition-title">Please provide &nbsp;·&nbsp; Business invoice <span class="badge badge-open">Open</span></p>
+    <p class="condition-desc">Florio — 07/28/25 deposit &nbsp;|&nbsp; $16,625.53</p>
+    <p class="condition-meta">Added Jun 22, 2026. No further activity yet.</p>
+  </div>
+  <div class="section-divider">Activity</div>
+  <div class="activity-list">
+    <div class="activity-item">
+      <div class="activity-dot dot-added"></div>
+      <div class="activity-content">
+        <p class="activity-time">Jun 22, 2026 · 6:19 PM ET</p>
+        <p class="activity-text">Condition added to loan</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
